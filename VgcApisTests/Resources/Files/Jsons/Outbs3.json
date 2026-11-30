@@ -22,18 +22,10 @@
       "测试": "中文1😀abc",
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 1234,
-            "users": [
-              {
-                "id": "e773487b-659c-4839-8f48-c1e0290d939d",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "1.2.3.4",
+        "port": 1234,
+        "id": "e773487b-659c-4839-8f48-c1e0290d939d",
+        "encryption": "none"
       },
       "tag": "agentout1",
       "streamSettings": {
@@ -50,19 +42,11 @@
     {
       "protocol": "vmess",
       "settings": {
-        "vnext": [
-          {
-            "address": "bing.com",
-            "port": 1235,
-            "users": [
-              {
-                "id": "5c7e39fa-8238-4f5e-98a9-006fb1fb2fc5",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
+        "address": "bing.com",
+        "port": 1235,
+        "id": "5c7e39fa-8238-4f5e-98a9-006fb1fb2fc5",
+        "alterId": 0,
+        "security": "auto"
       },
       "tag": "agentout2",
       "streamSettings": {
@@ -79,14 +63,10 @@
       {
       "protocol": "trojan",
       "settings": {
-        "servers": [
-          {
-            "address": "2.3.4.5",
-            "port": 2345,
-            "password": "eab3ff21b3b5",
-            "flow": ""
-          }
-        ]
+        "address": "2.3.4.5",
+        "port": 2345,
+        "password": "eab3ff21b3b5",
+        "flow": ""
       },
       "tag": "agentout3",
       "streamSettings": {

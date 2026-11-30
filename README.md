@@ -1,4 +1,4 @@
-V2RayGCon 是 windows 下 [xray-core](http://github.com/xtls/xray-core) 及 [v2ray-core v4.x](https://www.v2fly.org) 的图形（graphic）配置器（configer）。  
+V2RayGCon 是 windows 下 [xray-core](http://github.com/xtls/xray-core) 的图形（graphic）配置器（configer）。  
 
 [![Master Action Status][1]][2] [![Release][3]][4] [![Total Downloads][5]][6] [![License][7]][8]  
 

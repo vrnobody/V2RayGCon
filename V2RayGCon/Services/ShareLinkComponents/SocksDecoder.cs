@@ -72,7 +72,7 @@ namespace V2RayGCon.Services.ShareLinkComponents
             }
 
             var outb = Misc.Caches.Jsons.LoadTemplate("outbSocks");
-            var node = outb["settings"]["servers"][0];
+            var node = outb["settings"];
 
             // host:port
             VgcApis.Misc.Utils.TryParseAddress(parts.Last(), out string ip, out int port);
@@ -95,10 +95,8 @@ namespace V2RayGCon.Services.ShareLinkComponents
                 && !(string.IsNullOrEmpty(auths[0]) && string.IsNullOrEmpty(auths[1]))
             )
             {
-                node["users"] = new JArray
-                {
-                    new JObject { ["user"] = auths[0], ["pass"] = auths[1] },
-                };
+                node["user"] = auths[0];
+                node["pass"] = auths[1];
             }
 
             return outb;

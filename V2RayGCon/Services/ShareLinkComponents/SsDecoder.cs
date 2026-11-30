@@ -73,7 +73,7 @@ namespace V2RayGCon.Services.ShareLinkComponents
 
             VgcApis.Misc.Utils.TryParseAddress(ss.addr, out string ip, out int port);
             var outbSs = Misc.Caches.Jsons.LoadTemplate("outbSs");
-            var node = outbSs["settings"]["servers"][0];
+            var node = outbSs["settings"];
             node["address"] = ip;
             node["port"] = port;
             node["method"] = ss.method;

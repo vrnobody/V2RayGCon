@@ -54,11 +54,11 @@ namespace V2RayGCon.Services.ShareLinkComponents
             var o = outVmess as JObject;
             VgcApis.Misc.Utils.MergeJson(o, streamToken);
 
-            var node = outVmess["settings"]["vnext"][0];
+            var node = outVmess["settings"];
             node["address"] = vmess.add;
             node["port"] = VgcApis.Misc.Utils.Str2Int(vmess.port);
-            node["users"][0]["id"] = vmess.id;
-            node["users"][0]["alterId"] = VgcApis.Misc.Utils.Str2Int(vmess.aid);
+            node["id"] = vmess.id;
+            node["alterId"] = VgcApis.Misc.Utils.Str2Int(vmess.aid);
 
             var tpl = Misc.Caches.Jsons.LoadTemplate("tplLogWarn") as JObject;
             return GetParent()?.GenerateJsonConfing(tpl, outVmess);

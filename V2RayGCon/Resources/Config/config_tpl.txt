@@ -100,17 +100,9 @@
   "outbVless": {
     "protocol": "vmess",
     "settings": {
-      "vnext": [
-        {
-          "address": "",
-          "port": 1234,
-          "users": [
-            {
-              "id": ""
-            }
-          ]
-        }
-      ]
+      "address": "",
+      "port": 1234,
+      "id": ""
     },
     "tag": "agentout",
     "streamSettings": {}
@@ -118,19 +110,11 @@
   "outbVmess": {
     "protocol": "vmess",
     "settings": {
-      "vnext": [
-        {
-          "address": "",
-          "port": 1234,
-          "users": [
-            {
-              "id": "",
-              "alterId": 32,
-              "security": "auto"
-            }
-          ]
-        }
-      ]
+      "address": "",
+      "port": 1234,
+      "id": "",
+      "alterId": 32,
+      "security": "auto"
     },
     "tag": "agentout",
     "streamSettings": {}
@@ -143,13 +127,9 @@
   "outbTrojan": {
     "protocol": "trojan",
     "settings": {
-      "servers": [
-        {
-          "address": "127.0.0.1",
-          "port": 1080,
-          "password": ""
-        }
-      ]
+      "address": "127.0.0.1",
+      "port": 1080,
+      "password": ""
     },
     "tag": "agentout",
     "streamSettings": {}
@@ -157,29 +137,21 @@
   "outbSocks": {
     "protocol": "socks",
     "settings": {
-      "servers": [
-        {
-          "address": "127.0.0.1",
-          "port": 1080
-        }
-      ]
+      "address": "127.0.0.1",
+      "port": 1080
     },
     "tag": "agentout"
   },
   "outbSs": {
     "protocol": "shadowsocks",
     "settings": {
-      "servers": [
-        {
-          "email": "",
-          "address": "127.0.0.1",
-          "port": 1080,
-          "method": "aes-128-cfb",
-          "password": "",
-          "ota": false,
-          "level": 0
-        }
-      ]
+      "email": "",
+      "address": "127.0.0.1",
+      "port": 1080,
+      "method": "aes-128-cfb",
+      "password": "",
+      "ota": false,
+      "level": 0
     },
     "tag": "agentout"
   },

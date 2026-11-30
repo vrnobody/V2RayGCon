@@ -43,18 +43,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 443,
-            "users": [
-              {
-                "id": "700e9d09-3729-44c5-9381-2637486470be",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "1.2.3.4",
+        "port": 443,
+        "id": "700e9d09-3729-44c5-9381-2637486470be",
+        "encryption": "none"
       },
       "tag": "agentout000000",
       "streamSettings": {
@@ -74,18 +66,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 443,
-            "users": [
-              {
-                "id": "700e9d09-3729-44c5-9381-2637486470be",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "1.2.3.4",
+        "port": 443,
+        "id": "700e9d09-3729-44c5-9381-2637486470be",
+        "encryption": "none"
       },
       "tag": "agentout000000",
       "streamSettings": {
@@ -105,18 +89,10 @@
     {
       "protocol": "vmess",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 443,
-            "users": [
-              {
-                "id": "700e9d09-3729-44c5-9381-2637486470be",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "1.2.3.4",
+        "port": 443,
+        "id": "700e9d09-3729-44c5-9381-2637486470be",
+        "encryption": "none"
       },
       "tag": "agentout000001",
       "streamSettings": {
@@ -136,18 +112,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 443,
-            "users": [
-              {
-                "id": "700e9d09-3729-44c5-9381-2637486470be",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "1.2.3.4",
+        "port": 443,
+        "id": "700e9d09-3729-44c5-9381-2637486470be",
+        "encryption": "none"
       },
       "tag": "agentout000002",
       "streamSettings": {

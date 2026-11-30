@@ -94,7 +94,7 @@ namespace V2RayGCon.Services.ShareLinkComponents
             var outbSs = Misc.Caches.Jsons.LoadTemplate("outbTrojan");
 
             outbSs["streamSettings"] = Comm.GenStreamSetting(vee);
-            var node = outbSs["settings"]["servers"][0];
+            var node = outbSs["settings"];
             node["address"] = vee.host;
             node["port"] = vee.port;
             node["password"] = vee.auth1;
@@ -115,15 +115,15 @@ namespace V2RayGCon.Services.ShareLinkComponents
             outVmess["streamSettings"] = Comm.GenStreamSetting(vee);
 
             outVmess["protocol"] = "vless";
-            var node = outVmess["settings"]["vnext"][0];
+            var node = outVmess["settings"];
             node["address"] = vee.host;
             node["port"] = vee.port;
-            node["users"][0]["id"] = vee.auth1;
+            node["id"] = vee.auth1;
             if (!string.IsNullOrEmpty(vee.auth2))
             {
-                node["users"][0]["flow"] = vee.auth2;
+                node["flow"] = vee.auth2;
             }
-            node["users"][0]["encryption"] = string.IsNullOrEmpty(vee.auth3) ? "none" : vee.auth3;
+            node["encryption"] = string.IsNullOrEmpty(vee.auth3) ? "none" : vee.auth3;
             var tpl = Misc.Caches.Jsons.LoadTemplate("tplLogWarn") as JObject;
             return GenerateJsonConfing(tpl, outVmess);
         }

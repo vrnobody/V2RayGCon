@@ -131,18 +131,10 @@ function ParseConfig()
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "1.2.3.4",
-            "port": 443,
-            "users": [
-              {
-                "id": "dfa0db60-96bf-463a-9b15-adec36ea21ae",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+          "address": "1.2.3.4",
+          "port": 443,
+          "id": "dfa0db60-96bf-463a-9b15-adec36ea21ae",
+          "encryption": "none"
       },
       "tag": "agentout",
       "streamSettings": {

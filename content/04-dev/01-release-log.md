@@ -5,6 +5,11 @@ draft: false
 weight: 10
 ---
 
+##### `v2.3.0.0` 20261212
+
+解码分享链接时生成 xray-core 简化出站配置  
+生成链式代理时，使用 sockopt 取代 proxySettings 配置项
+
 ##### `v2.2.9.1` 20261002
 
 NeoLuna 插件删除 std.Misc:EncodeToShareLinkMetaData(config) 函数  

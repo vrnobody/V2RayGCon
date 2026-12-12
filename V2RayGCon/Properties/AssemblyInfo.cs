@@ -33,18 +33,18 @@ using System.Runtime.InteropServices;
 // 可以指定所有值，也可以使用以下所示的 "*" 预置版本号和修订号
 // 方法是按如下所示使用“*”: :
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("2.2.9.3")]
+[assembly: AssemblyVersion("2.3.0.0")]
 [assembly: AssemblyFileVersion("1.0.0.0")]
 
-// xray-core v25.9.11 simplify vless outbound config
-// postpone vless://... decode support
 // config example https://github.com/XTLS/Xray-core/pull/5124
 // v2rayn sharelink https://github.com/2dust/v2rayN/pull/9245
 
 /*
 
+--------------------------------------------------------------------
 v2.2.9.3 Switch to xray-core simplify outbound config.
 v2.2.9.2 Replace proxySettings with sockopt.
+--------------------------------------------------------------------
 v2.2.9.1 Remove std.Misc:EncodeToShareLinkMetaData(config) in NeoLuna plug-in.
          Remove load user data from properties feature.
          Remove CompressedUnicode* properties from userSettings.json

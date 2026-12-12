@@ -1,10 +1,10 @@
 {
-  "version": "2.2.9.1",
-  "md5": "C0D1C48645F6F7DF682275AD67F147AB",
+  "version": "2.3.0.0",
+  "md5": "9AD2DFB73F435149D9ACC7E3FD7C5E80",
   "warnings": [],
   "changes": [
-    "NeoLuna 插件删除 std.Misc:EncodeToShareLinkMetaData(config) 函数",
-    "移除从 Properties 加载用户配置功能",
-    "删除 userSettings.json 里面 CompressedUnicoce 开头的已弃用配置项"
+    "解码分享链接时生成 xray-core 简化出站配置",
+    "生成链式代理时，使用 sockopt 取代 proxySettings 配置项",
+    "建议备份后重新导入一次节点，减少重复节点"
   ]
 }
